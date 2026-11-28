@@ -13,4 +13,15 @@ Ví dụ:
 
  Nhập n = 35 → In ra: Cửa đã mở! (Vì 3 khác 5, và tổng 3 + 5 = 8 là số chẵn).
  Nhập n = 22 → In ra: Sai mật khẩu! (Dù tổng 2 + 2 = 4 là số chẵn, nhưng hai chữ số lại giống nhau).
- Nhập n = 43 → In ra: Sai mật khẩu! (Dù 4 khác 3, nhưng tổng 4 + 3 = 7 là số lẻ).
+ Nhập n = 43 → In ra: Sai mật khẩu! (Dù 4 khác 3, nhưng tổng 4 + 3 = 7 là số lẻ)
+  
+    if(x == y){
+       return: sai mật khẩu
+    }  
+    else{
+      if(x+y%2==0)
+        return: đúng mật khẩu 
+      else ( x+y%2==1)
+       return:sai mật khẩu   
+    }
+     
