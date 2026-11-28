@@ -1,0 +1,42 @@
+cho 3 số nguyên dương : 
+a , b , c : 
+viết code  tìm ra số lớn nhất : 
+
+gới ý để hình dung :
+Linh , Quỳnh , Bảo : 
+làm sao biết ai là người cao nhất :
+
+
+if ( a>b && b>C ){ // lớn nhất 
+
+        return a lớn nhất 
+
+}else{ // lớn nhất 
+ 
+ if ( a>b && c>b ){ // thứ 2 
+    return a là số lớn nhất 
+
+ } else if  (b>c){ //// thứ 2 
+         
+    return b là số lớn nhất   
+  
+  }else { // thứ 2 
+    return c là số lớn nhất 
+  }
+}
+
+kiểm tra;
+A= 12
+B= 6
+C= 9
+
+A= 6
+B= 9
+C= 12
+
+
+A= 6
+B= 12
+C= 9
+
+  
