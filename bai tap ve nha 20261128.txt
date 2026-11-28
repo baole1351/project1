@@ -38,5 +38,8 @@ C= 12
 A= 6
 B= 12
 C= 9
-
+ bài tập về nhà 
+ cho ba số nguyên dương
+  a,b,c 
+  tìm số nhỏ nhất 
   
