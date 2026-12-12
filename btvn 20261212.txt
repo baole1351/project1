@@ -1,2 +1,9 @@
+bước 1:
+       tải phầm mềm python về máy tính 
+       link:https://www.python.org/download
+bước2: 
+       khi cài xong python, kiểm tra cài thành công trong cmd bằng câu lệnh: python -v
+bước 3:
+      làm btvn 
 viết code python tìm số lớn nhất 
 lưu ý là trong file python "thuc_hanh_py"
