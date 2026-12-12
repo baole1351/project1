@@ -1,0 +1,2 @@
+viết code python tìm số lớn nhất 
+lưu ý là trong file python "thuc_hanh_py"
